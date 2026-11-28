@@ -1,0 +1,6 @@
+res://laboratorio.tscn
+res://cubo_se_cae.gd
+res://plataforma_centro.gd
+res://colchoneta.gd
+res://README.md
+res://jugador.gd

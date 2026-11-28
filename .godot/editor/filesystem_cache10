@@ -1,0 +1,7 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1795862279
+colchoneta.gd::GDScript::5776072136463574966::1795778668::0::1::::<>StaticBody2D<><>0<>0<><>::
+jugador.gd::GDScript::5268491879264844116::1795776701::0::1::::<>CharacterBody2D<><>0<>0<><>::
+laboratorio.gd::GDScript::3654659325036003283::1795776701::0::1::::<>Node2D<><>0<>0<><>::
+laboratorio.tscn::PackedScene::2162856874245154041::1795778990::0::1::::<><><>0<>0<><>::uid://bsclx8ep36ohv::::res://laboratorio.gd<>uid://chcdj58yiq3e3::::res://jugador.gd<>uid://coj8cghbhtix7::::res://colchoneta.gd
+README.md::TextFile::-1::1795777756::0::1::::<><><>0<>0<><>::
